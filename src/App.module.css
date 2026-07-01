@@ -1,0 +1,29 @@
+.card {
+  border: 2px solid #93c5fd;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-top: 1rem;
+  background: #f8fafc;
+  color: #111827;
+}
+
+.label {
+  color: #374151;
+  font-weight: 500;
+}
+
+.highlight {
+  color: #2563eb;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.code {
+  display: inline-block;
+  background: #f3f4f6;
+  color: #111827;
+  padding: 0.15rem 0.4rem;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+}
